@@ -1,16 +1,18 @@
-## Hi there 👋
+# Introduction
+Hello! My name is Damian.
 
-<!--
-**Anti303/Anti303** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Who am I?
++ **My major** is computer science, I am currently in my first year of university. While I don't have a whole lot of experience I do have some familiarity with C++
++ **Hobbies** include tabletop rpgs, music, and drawing :)
 
-Here are some ideas to get you started:
+### Contacts
+Some places to contact me are...
++ [Linkedin](https://www.linkedin.com/in/damian-hdz/)
++ [Gmail](mailto:moonjitso@gmail.com)
++ [Youtube](https://www.youtube.com/watch?v=xvFZjo5PgG0)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages
++ **C++**. I am somewhat familiar with functions & classes, have yet to make any meaningful projects.
++ **GML**. Stands for GameMaker Language, a simplified language for game development.
++ **Python**. Seems pretty simple to pick up, still haven't gotten around to learning it though.
+
