@@ -14,5 +14,6 @@ Some places to contact me are...
 ### Languages
 + **C++**. I am somewhat familiar with functions & classes, have yet to make any meaningful projects.
 + **GML**. Stands for GameMaker Language, a simplified language for game development.
-+ **Python**. Seems pretty simple to pick up, still haven't gotten around to learning it though.
++ **Python**. Decent understanding of the syntax.
++ **HTML & CSS**. Familiarity with the languages, their syntax, and how they go together.
 
